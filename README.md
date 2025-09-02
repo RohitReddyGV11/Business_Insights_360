@@ -3,7 +3,7 @@
 This project features an in-depth Power BI dashboard designed to analyze and visualize critical performance metrics across multiple departments at AtliQ Hardware. It delivers actionable insights into finance, sales, marketing, supply chain, and executive operations, enabling stakeholders to make informed, strategic decisions for business growth.
 
 ## Live Dashboard :
-Here is the report link you can explore it here :https://lnkd.in/gXdQF-Qj
+Here is the report link you can explore it here :https://lnkd.in/gei92W5p
 
 ## Dashboard Features :
 - **Finance View:** Explore P&L statements, product analysis, and net sales trends.
